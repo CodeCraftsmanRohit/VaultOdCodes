@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskMaster Pro - Advanced Task Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-tasks"></i>
+                <h1>TaskMaster Pro</h1>
+            </div>
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="user-info">
+                    <i class="fas fa-user-circle"></i>
+                    <span>Guest User</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <nav class="sidebar-nav">
+                <button class="nav-item active" data-view="all">
+                    <i class="fas fa-list"></i>
+                    <span>All Tasks</span>
+                    <span class="count" id="allCount">0</span>
+                </button>
+                <button class="nav-item" data-view="today">
+                    <i class="fas fa-calendar-day"></i>
+                    <span>Today</span>
+                    <span class="count" id="todayCount">0</span>
+                </button>
+                <button class="nav-item" data-view="upcoming">
+                    <i class="fas fa-calendar-week"></i>
+                    <span>Upcoming</span>
+                    <span class="count" id="upcomingCount">0</span>
+                </button>
+                <button class="nav-item" data-view="completed">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Completed</span>
+                    <span class="count" id="completedCount">0</span>
+                </button>
+            </nav>
+
+            <div class="sidebar-section">
+                <h3>Categories</h3>
+                <div class="category-list" id="categoryList">
+                    <div class="category-item" data-category="work">
+                        <span class="category-color" style="background: #ff6b6b;"></span>
+                        <span>Work</span>
+                    </div>
+                    <div class="category-item" data-category="personal">
+                        <span class="category-color" style="background: #4ecdc4;"></span>
+                        <span>Personal</span>
+                    </div>
+                    <div class="category-item" data-category="shopping">
+                        <span class="category-color" style="background: #ffd93d;"></span>
+                        <span>Shopping</span>
+                    </div>
+                    <div class="category-item" data-category="health">
+                        <span class="category-color" style="background: #6bcf7f;"></span>
+                        <span>Health</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-stats">
+                <h3>Statistics</h3>
+                <div class="stat-item">
+                    <span>Tasks Completed</span>
+                    <strong id="statsCompleted">0</strong>
+                </div>
+                <div class="stat-item">
+                    <span>Productivity</span>
+                    <strong id="statsProductivity">0%</strong>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Task Input -->
+            <div class="task-input-container">
+                <form id="taskForm" class="task-form">
+                    <div class="input-group">
+                        <input type="text" id="taskInput" placeholder="What needs to be done?" required>
+                        <button type="submit" class="btn-add">
+                            <i class="fas fa-plus"></i> Add Task
+                        </button>
+                    </div>
+                    <div class="task-options">
+                        <div class="option-group">
+                            <label><i class="fas fa-calendar"></i></label>
+                            <input type="date" id="taskDate">
+                        </div>
+                        <div class="option-group">
+                            <label><i class="fas fa-tag"></i></label>
+                            <select id="taskCategory">
+                                <option value="work">Work</option>
+                                <option value="personal">Personal</option>
+                                <option value="shopping">Shopping</option>
+                                <option value="health">Health</option>
+                            </select>
+                        </div>
+                        <div class="option-group">
+                            <label><i class="fas fa-flag"></i></label>
+                            <select id="taskPriority">
+                                <option value="low">Low</option>
+                                <option value="medium">Medium</option>
+                                <option value="high">High</option>
+                            </select>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Filters and Search -->
+            <div class="toolbar">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Search tasks...">
+                </div>
+                <div class="filter-options">
+                    <button class="filter-btn" id="sortBtn">
+                        <i class="fas fa-sort"></i> Sort
+                    </button>
+                    <button class="filter-btn" id="filterBtn">
+                        <i class="fas fa-filter"></i> Filter
+                    </button>
+                </div>
+            </div>
+
+            <!-- Task List -->
+            <div class="task-list-header">
+                <h2 id="viewTitle">All Tasks</h2>
+                <div class="view-options">
+                    <button class="view-btn active" data-layout="list">
+                        <i class="fas fa-list"></i>
+                    </button>
+                    <button class="view-btn" data-layout="grid">
+                        <i class="fas fa-th"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div id="taskList" class="task-list">
+                <!-- Tasks will be dynamically added here -->
+            </div>
+
+            <div id="emptyState" class="empty-state">
+                <i class="fas fa-clipboard-check"></i>
+                <h3>No tasks yet!</h3>
+                <p>Add your first task to get started</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Task Detail Modal -->
+    <div id="taskModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Task Details</h2>
+            <div id="taskDetails"></div>
+        </div>
+    </div>
+
+    <!-- Sort Menu -->
+    <div id="sortMenu" class="dropdown-menu">
+        <button data-sort="date">Sort by Date</button>
+        <button data-sort="priority">Sort by Priority</button>
+        <button data-sort="category">Sort by Category</button>
+        <button data-sort="name">Sort by Name</button>
+    </div>
+
+    <!-- Filter Menu -->
+    <div id="filterMenu" class="dropdown-menu">
+        <button data-filter="all">All Priorities</button>
+        <button data-filter="high">High Priority</button>
+        <button data-filter="medium">Medium Priority</button>
+        <button data-filter="low">Low Priority</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

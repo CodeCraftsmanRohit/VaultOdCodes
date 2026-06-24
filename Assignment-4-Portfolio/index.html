@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editkaro.in - Video Editing Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-film"></i>
+                <span>Editkaro.in</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Transform Your Vision Into Reality</h1>
+            <p class="hero-subtitle">Professional Video Editing & Social Media Marketing</p>
+            <a href="#portfolio" class="cta-button">Explore Our Work</a>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Our Portfolio</h2>
+            <p class="section-subtitle">Showcasing excellence across diverse video editing styles</p>
+            
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Work</button>
+                <button class="filter-btn" data-filter="short-form">Short Form</button>
+                <button class="filter-btn" data-filter="long-form">Long Form</button>
+                <button class="filter-btn" data-filter="gaming">Gaming</button>
+                <button class="filter-btn" data-filter="football">Football</button>
+                <button class="filter-btn" data-filter="ecommerce">eCommerce</button>
+                <button class="filter-btn" data-filter="documentary">Documentary</button>
+                <button class="filter-btn" data-filter="color-grading">Color Grading</button>
+                <button class="filter-btn" data-filter="anime">Anime</button>
+                <button class="filter-btn" data-filter="ads">Ads</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid">
+                <!-- Short Form Videos -->
+                <div class="portfolio-item" data-category="short-form">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=600&h=400&fit=crop" alt="Short Form Video">
+                            <div class="card-overlay">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Instagram Reel Compilation</h3>
+                            <p>Engaging short-form content optimized for social media</p>
+                            <span class="category-tag">Short Form</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="short-form">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=600&h=400&fit=crop" alt="TikTok Style">
+                            <div class="card-overlay">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Viral TikTok Style Edits</h3>
+                            <p>Fast-paced, trend-focused vertical videos</p>
+                            <span class="category-tag">Short Form</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Long Form Videos -->
+                <div class="portfolio-item" data-category="long-form">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1492619392772-1747c01ab952?w=600&h=400&fit=crop" alt="YouTube Video">
+                            <div class="card-overlay">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>YouTube Feature Video</h3>
+                            <p>Comprehensive storytelling with professional editing</p>
+                            <span class="category-tag">Long Form</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="long-form">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=600&h=400&fit=crop" alt="Tutorial">
+                            <div class="card-overlay">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Educational Tutorial Series</h3>
+                            <p>Detailed, informative long-form content</p>
+                            <span class="category-tag">Long Form</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gaming Videos -->
+                <div class="portfolio-item" data-category="gaming">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600&h=400&fit=crop" alt="Gaming Montage">
+                            <div class="card-overlay">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Epic Gaming Montage</h3>
+                            <p>High-energy gameplay highlights with dynamic transitions</p>
+                            <span class="category-tag">Gaming</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="gaming">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=600&h=400&fit=crop" alt="Esports">
+                            <div class="card-overlay">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Esports Tournament Highlight</h3>
+                            <p>Professional gaming content with cinematic flair</p>
+                            <span class="category-tag">Gaming</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Football Edits -->
+                <div class="portfolio-item" data-category="football">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=600&h=400&fit=crop" alt="Football Skills">
+                            <div class="card-overlay">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Football Skills Compilation</h3>
+                            <p>Dynamic edits showcasing the beautiful game</p>
+                            <span class="category-tag">Football</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="football">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=600&h=400&fit=crop" alt="Match Highlights">
+                            <div class="card-overlay">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Match Day Highlights</h3>
+                            <p>Thrilling moments from the pitch</p>
+                            <span class="category-tag">Football</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- eCommerce Ads -->
+                <div class="portfolio-item" data-category="ecommerce">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=600&h=400&fit=crop" alt="Product Showcase">
+                            <div class="card-overlay">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Product Showcase Ad</h3>
+                            <p>Sleek, conversion-focused eCommerce videos</p>
+                            <span class="category-tag">eCommerce</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="ecommerce">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=400&fit=crop" alt="Fashion Ad">
+                            <div class="card-overlay">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Fashion Brand Campaign</h3>
+                            <p>Stylish visuals that drive sales</p>
+                            <span class="category-tag">eCommerce</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Documentary Style -->
+                <div class="portfolio-item" data-category="documentary">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=600&h=400&fit=crop" alt="Documentary">
+                            <div class="card-overlay">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Nature Documentary</h3>
+                            <p>Cinematic storytelling with depth and emotion</p>
+                            <span class="category-tag">Documentary</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="documentary">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1485579149621-3123dd979885?w=600&h=400&fit=crop" alt="Behind Scenes">
+                            <div class="card-overlay">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Behind The Scenes</h3>
+                            <p>Authentic, raw documentary footage</p>
+                            <span class="category-tag">Documentary</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Color Grading -->
+                <div class="portfolio-item" data-category="color-grading">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?w=600&h=400&fit=crop" alt="Cinematic Grading">
+                            <div class="card-overlay">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Cinematic Color Grading</h3>
+                            <p>Professional color correction and grading services</p>
+                            <span class="category-tag">Color Grading</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="color-grading">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?w=600&h=400&fit=crop" alt="Mood Enhancement">
+                            <div class="card-overlay">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Mood Enhancement</h3>
+                            <p>Creating atmosphere through color</p>
+                            <span class="category-tag">Color Grading</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Anime Videos -->
+                <div class="portfolio-item" data-category="anime">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=600&h=400&fit=crop" alt="Anime Edit">
+                            <div class="card-overlay">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Anime AMV</h3>
+                            <p>Stylized anime music video edits</p>
+                            <span class="category-tag">Anime</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="anime">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?w=600&h=400&fit=crop" alt="Anime Compilation">
+                            <div class="card-overlay">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Epic Anime Compilation</h3>
+                            <p>Action-packed scenes with perfect timing</p>
+                            <span class="category-tag">Anime</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ads -->
+                <div class="portfolio-item" data-category="ads">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?w=600&h=400&fit=crop" alt="Commercial">
+                            <div class="card-overlay">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Brand Commercial</h3>
+                            <p>Impactful advertising that converts</p>
+                            <span class="category-tag">Ads</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="ads">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?w=600&h=400&fit=crop" alt="Social Media Ad">
+                            <div class="card-overlay">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Social Media Ad Campaign</h3>
+                            <p>Optimized for maximum engagement</p>
+                            <span class="category-tag">Ads</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Editkaro.in</h2>
+                    <p>We are a professional video editing and social media marketing agency dedicated to transforming your raw footage into captivating visual stories. With expertise across diverse categories, we bring creativity, precision, and passion to every project.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h3>500+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>200+</h3>
+                            <p>Happy Clients</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>10+</h3>
+                            <p>Video Categories</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=500&h=600&fit=crop" alt="Video Editing">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Create Together</h2>
+            <p class="section-subtitle">Ready to bring your vision to life?</p>
+            <div class="contact-buttons">
+                <a href="mailto:contact@editkaro.in" class="contact-btn">
+                    <i class="fas fa-envelope"></i> Email Us
+                </a>
+                <a href="https://wa.me/1234567890" class="contact-btn">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+                <a href="https://instagram.com/editkaro.in" class="contact-btn">
+                    <i class="fab fa-instagram"></i> Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Editkaro.in. All rights reserved. | Professional Video Editing & Social Media Marketing</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Video Lightbox Modal -->
+    <div id="videoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="video-container">
+                <iframe id="videoFrame" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
